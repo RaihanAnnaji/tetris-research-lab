@@ -6,7 +6,7 @@ export const study = {
   university: 'Universitas Telkom Kampus Purwokerto',
   contact: '098765434',
   retention: '17-12-2026',
-  approved: true,
+  approved: false,
   consentVersion: 'v1',
   text: 'Anda akan menjalani latihan dan lima sesi. Kami mencatat jawaban profil, tindakan permainan, waktu, hasil, dan perubahan fokus halaman. Data berkode disimpan di perangkat Anda serta Google Sheets privat untuk analisis tugas akhir. Hanya tim penelitian yang berwenang mengaksesnya. Hasil dilaporkan secara agregat. Partisipasi sukarela. Anda dapat berhenti kapan saja tanpa konsekuensi atau menghubungi peneliti untuk menarik data. Bermain dapat menyebabkan lelah. Berhentilah bila tidak nyaman.',
 }
